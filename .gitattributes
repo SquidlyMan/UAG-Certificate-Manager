@@ -1,0 +1,2 @@
+# keep the script byte for byte, so its SHA-256 matches on every platform
+*.ps1 -text

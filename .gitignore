@@ -1,0 +1,19 @@
+# audit logs and backups a run writes
+UAGCertManager.log
+*.log
+Backups/
+Cert_Backups/
+# certificates and keys never belong in the repository
+*.pfx
+*.p12
+*.key
+*.pem
+*.cer
+*.crt
+*.pub
+# exported appliance settings
+*-settings-*
+*-SAML-*.xml
+# OS and editor files
+.DS_Store
+Thumbs.db
