@@ -18,8 +18,9 @@ Gateway SSL certificate, and every SAML metadata document. One script, no module
 
 - It never exports or extracts the private key of the Internet or Admin interface certificate. Those come from
   the organization's certificate store; a backup written by this tool holds public material only.
-- It never writes a password, private key, token or session cookie into a report, a log or an export. The UAG API
-  masks stored secrets as `*****`, and the tool keeps them masked.
+- It never adds a password, private key, token or session cookie to a report or a log, and it leaves private keys out
+  of the INI export. The JSON export holds the settings as the appliance returns them. UAG masks stored passwords as
+  `*****`, but treat the file as sensitive.
 - It never follows an HTTP redirect from the appliance (since v1.09), so a certificate upload, a password or a session
   cookie cannot be passed on to another address.
 - It never changes an appliance unless a change was requested on the command line. Trust-store changes are one
